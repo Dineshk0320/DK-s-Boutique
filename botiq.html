@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DK's Boutique</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#fff8f6;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#d8a7b1;
+      color:black;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:28px;
+    }
+
+    nav a{
+      color:black;
+      text-decoration:none;
+      margin-left:20px;
+      font-size:16px;
+    }
+
+    .hero{
+      height:90vh;
+      background:url('v3.jpg') center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.5);
+      padding:40px;
+      border-radius:10px;
+    }
+
+    .hero h2{
+      font-size:45px;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      font-size:18px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#d8a7b1;
+      color:white;
+      padding:12px 25px;
+      text-decoration:none;
+      border-radius:5px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#c48d99;
+    }
+
+    .section{
+      padding:60px 8%;
+      text-align:center;
+    }
+
+    .section h2{
+      margin-bottom:20px;
+      font-size:32px;
+      color:#b76e79;
+    }
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+    }
+
+    .card h3{
+      margin:15px 0 10px;
+    }
+
+    .card p{
+      padding:0 15px 20px;
+      color:#666;
+    }
+
+    .about{
+      background:#ffeef2;
+    }
+
+    footer{
+      background:#d8a7b1;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .hero h2{
+        font-size:32px;
+      }
+
+      nav{
+        display:none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>DK's Boutique</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Style Meets Elegance</h2>
+      <p>Discover trendy and beautiful outfits for every occasion.</p>
+      <a href="#collection" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Collection -->
+  <section class="section" id="collection">
+    <h2>Our Collection</h2>
+
+    <div class="products">
+
+      <div class="card">
+        <img src="v4.jpg" alt="">
+        <h3>Casual's Dresses</h3>
+        <p>Perfect outfits for casual and special occasions.</p>
+      </div>
+
+      <div class="card">
+        <img src="t3.jpg" alt="">
+        <h3>Designer Sarees</h3>
+        <p>Elegant traditional sarees with modern style.</p>
+      </div>
+
+      <div class="card">
+        <img src="v5.png" alt="">
+        <h3>Treditional Outfits</h3>
+        <p>Complete your look with trendy treditional outfits.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <h2>About Us</h2>
+    <p>
+      DK's Boutique offers premium fashion collections with modern designs,
+      quality fabrics, and affordable prices. We bring style and confidence to every customer.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: DKboutique@gmail.com</p>
+    <p>Phone: +91 6380661552</p>
+    <p>Location: Tamil Nadu, India</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 DK's Boutique | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
